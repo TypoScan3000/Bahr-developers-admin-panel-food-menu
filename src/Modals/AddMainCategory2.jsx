@@ -72,7 +72,7 @@ const AddMainCategory2 = () => {
 
   const translate = ALL_DATA.useTranslate();
 
-  // Add taranslete and Category functions
+  // Add translate and Category functions
   const addTranslate = useMutation({
     mutationFn: TranslateUtils.postTranslate,
     onSuccess: (data) => {
@@ -80,7 +80,7 @@ const AddMainCategory2 = () => {
       queryClient.invalidateQueries({ queryKey: [QUERY_KEY.translate] });
     },
     onError: (err) => {
-      console.log(err, "Add translete");
+      console.log(err, "Add translate");
       toast.error("Something went wrong");
     },
   });

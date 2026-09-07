@@ -77,11 +77,11 @@ const EditImage = ({ data }) => {
     mutationFn: FoodUtils.addSingleImage,
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: [QUERY_KEY.category] });
-      toast.success("Add succes image");
+      toast.success("Add success image");
       handleClose();
     },
     onError: (err) => {
-      console.log(err, "Add aimage");
+      console.log(err, "Add an image");
       toast.error("Error");
     },
   });
@@ -129,7 +129,7 @@ const EditImage = ({ data }) => {
                 id={`transition-modal-description${data.id}`}
                 sx={{ mt: 2 }}
               >
-                Edit to praduct images
+                Edit to product images
               </Typography>
               <div className="title-edit flex items-center gap-3">
                 <h2 className="font-bold">Name:</h2>

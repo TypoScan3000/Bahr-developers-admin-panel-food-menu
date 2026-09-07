@@ -123,7 +123,7 @@ const AddFood = () => {
     mutationFn: FoodUtils.addFood,
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: [QUERY_KEY.category] });
-      toast.success("Succes add food");
+      toast.success("Success add food");
       handleClose();
     },
     onError: (err) => {

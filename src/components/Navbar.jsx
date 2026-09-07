@@ -40,7 +40,7 @@ const Navbar = (props) => {
     queryClient.invalidateQueries({ type: "all" });
   };
 
-  // handLe Search
+  // handle Search
   const handleSearch = async (e) => {
     e.preventDefault();
     const inputValue = e.target.value.trim();
@@ -75,7 +75,7 @@ const Navbar = (props) => {
                 width={50}
                 className="rounded-md"
                 src={`${IMG_BASE_URL}${restaurant?.image_url}`}
-                alt="restuarant Img"
+                alt="restaurant Img"
                 effect="blur"
                 height={50}
               />

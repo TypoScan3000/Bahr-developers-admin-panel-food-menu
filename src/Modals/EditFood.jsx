@@ -74,7 +74,7 @@ const EditFood = ({ data }) => {
     mutationFn: FoodUtils.editFood,
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: [QUERY_KEY.category] });
-      toast.success("Succes edit");
+      toast.success("Success edit");
       handleClose();
     },
     onError: (err) => {

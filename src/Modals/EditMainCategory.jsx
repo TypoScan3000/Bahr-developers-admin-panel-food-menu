@@ -70,7 +70,7 @@ const EditMainCategory = (props) => {
 
   const translate = ALL_DATA.useTranslate();
 
-  // Add taranslete and Category functions
+  // Add translate and Category functions
 
   const EditMainCategory = useMutation({
     mutationFn: CategoryUtils.editCategory,
@@ -114,7 +114,7 @@ const EditMainCategory = (props) => {
         queryClient.invalidateQueries({ queryKey: [QUERY_KEY.translate] });
       },
       onError: (err) => {
-        console.log(err, "add translete");
+        console.log(err, "add translate");
         toast.error("Something went wrong");
       },
     });

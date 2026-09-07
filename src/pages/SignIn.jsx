@@ -33,7 +33,7 @@ const SignIn = () => {
       });
 
       if (login.status < 300) {
-        toast.success("successfully log in");
+        toast.success("Successfully logged in");
         localStorage.setItem("id", login?.data?.restourant_id);
         setTimeout(() => {
           navigate(`/${login?.data?.restourant_id}`);
